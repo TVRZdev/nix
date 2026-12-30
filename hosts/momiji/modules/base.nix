@@ -21,8 +21,6 @@
       cores = 6;
       auto-optimise-store = true;
 
-      trusted-users = ["yanville"];
-
       extra-substituters = [
         "https://freesmlauncher.cachix.org"
         "https://freshgram-nix.cachix.org"
@@ -59,7 +57,7 @@
     mtr.enable = true;
     nh = {
       enable = true;
-      flake = "/home/yanville/nixos";
+      flake = "/home/tvrz/nixos";
     };
   };
 

@@ -21,13 +21,6 @@ in {
   time.timeZone = "Etc/UTC";
   i18n.defaultLocale = "C.UTF-8";
 
-  users.users.yanville = {
-    isNormalUser = true;
-    extraGroups = ["wheel"];
-    shell = pkgs.zsh;
-    openssh.authorizedKeys.keys = [keys.yanville];
-  };
-
   programs.zsh = {
     enable = true;
     ohMyZsh = {
@@ -36,10 +29,6 @@ in {
       plugins = ["git"];
     };
   };
-
-  systemd.tmpfiles.rules = [
-    "f /home/yanville/.zshrc 0644 yanville users - -"
-  ];
 
   security.sudo.wheelNeedsPassword = false;
 
@@ -72,7 +61,6 @@ in {
       "nix-command"
       "flakes"
     ];
-    trusted-users = ["yanville"];
   };
 
   system.stateVersion = "26.05";

@@ -13,7 +13,5 @@
   };
 
   users.groups.transmission = {};
-  users.users.yanville.extraGroups = ["transmission"];
-
   environment.systemPackages = with pkgs; [fragments];
 }

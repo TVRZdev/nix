@@ -12,7 +12,6 @@ in {
       ];
       openssh.authorizedKeys.keys = [
         keys.tvrz
-        keys.yanville
       ];
     };
   };

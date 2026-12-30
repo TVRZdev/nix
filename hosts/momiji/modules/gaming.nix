@@ -16,5 +16,4 @@
     };
     gamemode.enable = true;
   };
-  users.users.yanville.extraGroups = ["gamemode"];
 }

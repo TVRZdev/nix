@@ -10,8 +10,6 @@ in {
   };
 
   users.groups.bettbox = {};
-  users.users.yanville.extraGroups = ["bettbox"];
-
   security.wrappers.BettboxCore = {
     source = "${bettbox}/libexec/bettbox/BettboxCore";
     owner = "root";

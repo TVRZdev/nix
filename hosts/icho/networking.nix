@@ -9,8 +9,8 @@
     ];
 
     extraHosts = ''
-      89.144.32.120 icho.wanivy.com icho
-      2a07:54c1:c000:2137:89:144:32:120 icho.wanivy.com icho
+      89.144.32.120 icho
+      2a07:54c1:c000:2137:89:144:32:120 icho
     '';
   };
 
