@@ -7,11 +7,7 @@
   boot.loader.systemd-boot.enable = lib.mkDefault true;
 
   environment.systemPackages = with pkgs; [
-    (
-      if config.networking.hostName == "momiji"
-      then btop-cuda
-      else btop
-    )
+    btop
     curl
     dnsutils
     eza

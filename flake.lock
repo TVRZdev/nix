@@ -1,25 +1,5 @@
 {
   "nodes": {
-    "agenix": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795823210,
-        "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
-        "owner": "ryantm",
-        "repo": "agenix",
-        "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ryantm",
-        "repo": "agenix",
-        "type": "github"
-      }
-    },
     "bootvine": {
       "inputs": {
         "crane": "crane",
@@ -60,21 +40,6 @@
         "type": "github"
       }
     },
-    "crane_2": {
-      "locked": {
-        "lastModified": 1789760033,
-        "narHash": "sha256-jtT4yxZpR8seYnlCMMWSSPlFN92zO6ICuZ8pJrmi86k=",
-        "owner": "ipetkov",
-        "repo": "crane",
-        "rev": "73b980519cefc727a5f6cc8e5c0947a2f9be6edd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ipetkov",
-        "repo": "crane",
-        "type": "github"
-      }
-    },
     "disko": {
       "inputs": {
         "nixpkgs": [
@@ -92,22 +57,6 @@
       "original": {
         "owner": "nix-community",
         "repo": "disko",
-        "type": "github"
-      }
-    },
-    "flake-compat": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1767039857,
-        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
-        "owner": "NixOS",
-        "repo": "flake-compat",
-        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "flake-compat",
         "type": "github"
       }
     },
@@ -167,29 +116,6 @@
       "original": {
         "owner": "ArisoN-ext",
         "repo": "freshGram-nix",
-        "type": "github"
-      }
-    },
-    "helium-browser": {
-      "inputs": {
-        "home-manager": [
-          "home-manager"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797619829,
-        "narHash": "sha256-bYi6uyBOdb4W0qbnA+CnRwiCF4gU4IeebhER5N8XeQI=",
-        "owner": "0xc000022070",
-        "repo": "helium-browser-flake",
-        "rev": "fb3b4ef6907ea6a200fb50096c4ce2a7ebfad0f3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "0xc000022070",
-        "repo": "helium-browser-flake",
         "type": "github"
       }
     },
@@ -266,30 +192,6 @@
         "type": "github"
       }
     },
-    "lanzaboote": {
-      "inputs": {
-        "crane": "crane_2",
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "pre-commit": "pre-commit",
-        "rust-overlay": "rust-overlay_2"
-      },
-      "locked": {
-        "lastModified": 1790423250,
-        "narHash": "sha256-sr4Kfp6yaXUeyKL6n0Y8/ElcR3momIRC20HFc+LF22s=",
-        "owner": "nix-community",
-        "repo": "lanzaboote",
-        "rev": "c1c5edd31802d181c8aa2c71588995d93425d650",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "ref": "v1.2.0",
-        "repo": "lanzaboote",
-        "type": "github"
-      }
-    },
     "libnbtplusplus": {
       "flake": false,
       "locked": {
@@ -304,27 +206,6 @@
         "owner": "FreesmTeam",
         "repo": "libnbtplusplus",
         "type": "github"
-      }
-    },
-    "mpc-bot": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797092552,
-        "narHash": "sha256-TfdHM76scCfh3ZuytPPjnUMEb/SeiqRppfLpAPn1iqA=",
-        "ref": "mpc-bot-golang",
-        "rev": "df7cf9327844d9f6798a75524caf72458866e39a",
-        "revCount": 197,
-        "type": "git",
-        "url": "ssh://git@github.com/TVRZdev/MPC-bot.git"
-      },
-      "original": {
-        "ref": "mpc-bot-golang",
-        "type": "git",
-        "url": "ssh://git@github.com/TVRZdev/MPC-bot.git"
       }
     },
     "nix-darwin": {
@@ -434,19 +315,6 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
       }
     },
-    "nixpkgs-stable": {
-      "locked": {
-        "lastModified": 1797808816,
-        "narHash": "sha256-KIei5/P2qnEPGGAy4bjNXmIv9kI39Ew7CAYHNIibMdo=",
-        "rev": "1fbe61b5b2777efca71359c92e61e1a638760997",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3221.1fbe61b5b277/nixexprs.tar.zst"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst"
-      }
-    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1793110635,
@@ -492,43 +360,16 @@
         "type": "github"
       }
     },
-    "pre-commit": {
-      "inputs": {
-        "flake-compat": "flake-compat",
-        "nixpkgs": [
-          "lanzaboote",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1789514889,
-        "narHash": "sha256-PFD1nxptCXJyJoiYO1gf/5Vv43yqGpHtMC6LUhl9/pQ=",
-        "owner": "cachix",
-        "repo": "git-hooks.nix",
-        "rev": "59f4ca0d063a1a3ec722c88b51a33004862e5379",
-        "type": "github"
-      },
-      "original": {
-        "owner": "cachix",
-        "repo": "git-hooks.nix",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
-        "agenix": "agenix",
         "bootvine": "bootvine",
         "disko": "disko",
         "freesm": "freesm",
         "freshgram": "freshgram",
-        "helium-browser": "helium-browser",
         "home-manager": "home-manager",
-        "lanzaboote": "lanzaboote",
-        "mpc-bot": "mpc-bot",
         "nix-flatpak": "nix-flatpak",
         "nixcord": "nixcord",
         "nixpkgs": "nixpkgs_4",
-        "nixpkgs-stable": "nixpkgs-stable",
         "spicetify": "spicetify",
         "zen-browser": "zen-browser"
       }
@@ -546,27 +387,6 @@
         "owner": "oxalica",
         "repo": "rust-overlay",
         "rev": "5b87ee0513c29127a01ad06e9cb362ea5ce91e78",
-        "type": "github"
-      },
-      "original": {
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "type": "github"
-      }
-    },
-    "rust-overlay_2": {
-      "inputs": {
-        "nixpkgs": [
-          "lanzaboote",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1789889921,
-        "narHash": "sha256-aL/ogiN7qZCGeNovS1f9hX73jwYIKb4Pcq6AZm57WtY=",
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "rev": "1fb104a12a8667045559b2575d6d448ae2fbd99b",
         "type": "github"
       },
       "original": {

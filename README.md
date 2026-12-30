@@ -4,9 +4,7 @@
 
 | hostname | role |
 | --- | --- |
-| `momiji` | my desktop and gaming workstation |
-| `keyaki` | Ryzen/Radeon KDE gaming workstation belonging to [@TVRZ](https://github.com/tvrzdev) |
-| `icho 🇵🇱` | VPS in Poland |
+| `keyaki` | My work PC |
 | `sugi` | example meta-config |
 
 #
@@ -19,6 +17,4 @@
 | `hosts/<hostname>/modules/` | system services and features |
 | `hosts/<hostname>/home/` | Home Manager configuration for desktop hosts |
 | `packages/clientside/` | shared desktop packages |
-| `packages/serverside/` | shared server packages |
 | `hosts/keys.nix` | public host keys |
-| `secrets.nix` | Agenix secret recipients |

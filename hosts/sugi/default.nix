@@ -21,6 +21,13 @@ in {
   time.timeZone = "Etc/UTC";
   i18n.defaultLocale = "C.UTF-8";
 
+  users.users.tvrz = {
+    isNormalUser = true;
+    extraGroups = ["wheel"];
+    shell = pkgs.zsh;
+    openssh.authorizedKeys.keys = [keys.tvrz];
+  };
+
   programs.zsh = {
     enable = true;
     ohMyZsh = {
@@ -61,6 +68,7 @@ in {
       "nix-command"
       "flakes"
     ];
+    trusted-users = ["tvrz"];
   };
 
   system.stateVersion = "26.05";
